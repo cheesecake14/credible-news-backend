@@ -8,9 +8,9 @@ const app = express();
 // eslint-disable-next-line no-undef
 const PORT = process.env.PORT || 5000;
 
-// Enable CORS for the frontend
+// Enable CORS for the deployed frontend on Hostinger
 app.use(cors({
-  origin: ['http://localhost:5173', 'http://localhost:5174', 'http://127.0.0.1:5173', 'http://127.0.0.1:5174'],
+  origin: ['http://localhost:5173', 'http://localhost:5174', 'http://127.0.0.1:5173', 'http://127.0.0.1:5174', 'https://truescope.sdaoems.shop'],
   credentials: true
 }));
 
